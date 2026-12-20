@@ -13,7 +13,7 @@ Food-ML-Analysis/
 ├── ORIGINAL-QUESTIONS/
 │   └── Food 10 Questions.pdf                     # Assignment questions (Section 3: Fast Food Dataset)
 ├── analysis/
-│   └── analysis.py                               # Prints dataset checks & answers to all 10 questions
+│   └── analysis.py                               # Prints dataset checks & answers to all 10 questions IN PYTHON
 ├── visualisation/
 │   ├── generate_charts.py                        # Generates all 10 charts using Seaborn & Matplotlib
 │   ├── q1_food_items_by_restaurant.png
