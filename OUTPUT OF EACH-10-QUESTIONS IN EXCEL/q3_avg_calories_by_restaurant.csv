@@ -1,0 +1,9 @@
+restaurant,avg_calories,median_calories,min_calories,max_calories
+Mcdonalds,640.35,540.0,140,2430
+Sonic,631.7,570.0,100,1350
+Burger King,608.57,555.0,190,1550
+Arbys,532.73,550.0,70,1030
+Dairy Queen,520.24,485.0,20,1260
+Subway,503.02,460.0,50,1160
+Taco Bell,443.65,420.0,140,880
+Chick Fil-A,384.44,390.0,70,970

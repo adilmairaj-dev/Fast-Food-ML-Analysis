@@ -1,0 +1,9 @@
+restaurant,avg_protein,median_protein,max_protein,valid_items
+Mcdonalds,40.3,33.0,186.0,57
+Chick Fil-A,31.7,29.0,103.0,27
+Subway,30.31,26.0,78.0,96
+Burger King,30.01,29.0,134.0,69
+Arbys,29.25,29.0,62.0,55
+Sonic,29.19,30.0,67.0,53
+Dairy Queen,24.83,23.0,49.0,42
+Taco Bell,17.42,16.0,37.0,115
